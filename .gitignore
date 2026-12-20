@@ -1,5 +1,6 @@
+dist/
+build/
+*.egg-info/
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.DS_Store
-Thumbs.db
+*.pyc
+

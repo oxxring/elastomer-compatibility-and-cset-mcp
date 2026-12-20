@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oxxring-elastomer-mcp"
+version = "1.1.0"
+description = "Zero-dependency O-ring elastomer chemical compatibility, ASTM D395 compression-set benchmark, thermal groove-lock calculator & MCP stdio server (584 compounds, 7,736 pairings)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "OXXRING Technical Applications Team", email = "support@oxxring.com"}
+]
+keywords = ["mcp", "o-ring", "elastomer", "fkm", "epdm", "nbr", "ffkm", "sealing", "astm-d395", "iso-3601", "materials-science"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Manufacturing",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://oxxring.com/pages/chemical-compatibility"
+Documentation = "https://oxxring.github.io/"
+Repository = "https://github.com/oxxring/elastomer-compatibility-and-cset-mcp"
+"CERN Zenodo DOI" = "https://doi.org/10.5281/zenodo.25460956"
+"Kaggle Dataset DOI" = "https://doi.org/10.34740/kaggle/dsv/24639097"
+"Glama MCP Listing" = "https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp"
+
+[project.scripts]
+oxxring-elastomer-mcp = "oxxring_elastomer_mcp.mcp_server:main"
+oxxring-seal = "oxxring_elastomer_mcp.seal_screen:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+oxxring_elastomer_mcp = ["data/*.json"]

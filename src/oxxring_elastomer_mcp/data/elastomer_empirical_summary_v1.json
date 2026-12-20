@@ -1,0 +1,1347 @@
+{
+  "dataset_name": "OXXRING Empirical Elastomer Compression-Set & Multi-Source Chemical Screening Dataset",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "OXXRING Technical Applications Team",
+  "reference_urls": {
+    "chemical_compatibility": "https://oxxring.com/pages/chemical-compatibility",
+    "material_guide": "https://oxxring.com/pages/material-guide",
+    "flagship_study": "https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide"
+  },
+  "methodology_note": "Aggregated, fully anonymized statistics derived from 584 unique commercial elastomer compounds (after property-fingerprint deduplication of 784 datasheets) and 7,736 multi-source chemical pairings (64.9% 3-source consensus, 35.1% 2-source consensus). All third-party trademarks and proprietary compound identifiers are excluded.",
+  "corpus_summary": {
+    "raw_datasheets_audited": 784,
+    "duplicate_assets_removed": 200,
+    "unique_compounds_5fam": 584,
+    "unique_by_family": {
+      "VMQ": 107,
+      "FKM": 191,
+      "EPDM": 89,
+      "NBR": 142,
+      "FFKM": 55
+    },
+    "total_chemical_pairings": 7736,
+    "three_source_share_pct": 64.9,
+    "two_source_share_pct": 35.1,
+    "shared_5fam_fluids": 529
+  },
+  "family_profiles": {
+    "NBR": {
+      "full_name": "Acrylonitrile Butadiene Rubber (Nitrile)",
+      "temp_min_c": -30,
+      "temp_max_c": 100,
+      "alpha_L_per_K": 0.000112
+    },
+    "EPDM": {
+      "full_name": "Ethylene Propylene Diene Monomer",
+      "temp_min_c": -45,
+      "temp_max_c": 150,
+      "alpha_L_per_K": 0.00016
+    },
+    "FKM": {
+      "full_name": "Fluoroelastomer (ASTM D1418 FKM)",
+      "temp_min_c": -20,
+      "temp_max_c": 200,
+      "alpha_L_per_K": 0.00018
+    },
+    "VMQ": {
+      "full_name": "Methyl Vinyl Silicone Rubber",
+      "temp_min_c": -55,
+      "temp_max_c": 200,
+      "alpha_L_per_K": 0.00025
+    },
+    "FFKM": {
+      "full_name": "Perfluoroelastomer",
+      "temp_min_c": -15,
+      "temp_max_c": 260,
+      "alpha_L_per_K": 0.00024
+    }
+  },
+  "mechanical_benchmarks": {
+    "NBR_70A": {
+      "family": "NBR",
+      "hardness_shore_a": 70,
+      "tensile_mpa": {
+        "n": 51,
+        "min": 7.0,
+        "min_1d": "7.0",
+        "p10": 11.68,
+        "p25": 12.29,
+        "p25_1d": "12.3",
+        "median": 14.13,
+        "median_1d": "14.1",
+        "median_0d": "14",
+        "p75": 16.2,
+        "p75_1d": "16.2",
+        "p90": 17.6,
+        "max": 21.52,
+        "max_1d": "21.5",
+        "mean": 14.47,
+        "cv_pct": 19.8,
+        "cv_1d": "19.8",
+        "cv_0d": "20",
+        "ratio": 3.07,
+        "ratio_1d": "3.1"
+      },
+      "elongation_pct": {
+        "n": 54,
+        "min": 180.0,
+        "min_1d": "180.0",
+        "p10": 250.6,
+        "p25": 275.25,
+        "p25_1d": "275.3",
+        "median": 312.0,
+        "median_1d": "312.0",
+        "median_0d": "312",
+        "p75": 350.0,
+        "p75_1d": "350.0",
+        "p90": 456.65,
+        "max": 600.0,
+        "max_1d": "600.0",
+        "mean": 330.79,
+        "cv_pct": 28.0,
+        "cv_1d": "28.0",
+        "cv_0d": "28",
+        "ratio": 3.33,
+        "ratio_1d": "3.3"
+      }
+    },
+    "EPDM_70A": {
+      "family": "EPDM",
+      "hardness_shore_a": 70,
+      "tensile_mpa": {
+        "n": 40,
+        "min": 4.1,
+        "min_1d": "4.1",
+        "p10": 9.73,
+        "p25": 10.26,
+        "p25_1d": "10.3",
+        "median": 11.96,
+        "median_1d": "12.0",
+        "median_0d": "12",
+        "p75": 14.16,
+        "p75_1d": "14.2",
+        "p90": 15.34,
+        "max": 16.6,
+        "max_1d": "16.6",
+        "mean": 11.93,
+        "cv_pct": 25.6,
+        "cv_1d": "25.6",
+        "cv_0d": "26",
+        "ratio": 4.05,
+        "ratio_1d": "4.0"
+      },
+      "elongation_pct": {
+        "n": 38,
+        "min": 155.0,
+        "min_1d": "155.0",
+        "p10": 190.0,
+        "p25": 223.75,
+        "p25_1d": "223.8",
+        "median": 300.0,
+        "median_1d": "300.0",
+        "median_0d": "300",
+        "p75": 393.0,
+        "p75_1d": "393.0",
+        "p90": 494.1,
+        "max": 590.0,
+        "max_1d": "590.0",
+        "mean": 322.63,
+        "cv_pct": 37.3,
+        "cv_1d": "37.3",
+        "cv_0d": "37",
+        "ratio": 3.81,
+        "ratio_1d": "3.8"
+      }
+    },
+    "FKM_70A": {
+      "family": "FKM",
+      "hardness_shore_a": 70,
+      "tensile_mpa": {
+        "n": 21,
+        "min": 6.55,
+        "min_1d": "6.6",
+        "p10": 6.89,
+        "p25": 9.0,
+        "p25_1d": "9.0",
+        "median": 11.6,
+        "median_1d": "11.6",
+        "median_0d": "12",
+        "p75": 14.0,
+        "p75_1d": "14.0",
+        "p90": 15.4,
+        "max": 16.87,
+        "max_1d": "16.9",
+        "mean": 11.56,
+        "cv_pct": 27.5,
+        "cv_1d": "27.5",
+        "cv_0d": "28",
+        "ratio": 2.58,
+        "ratio_1d": "2.6"
+      },
+      "elongation_pct": {
+        "n": 21,
+        "min": 100.0,
+        "min_1d": "100.0",
+        "p10": 163.0,
+        "p25": 190.0,
+        "p25_1d": "190.0",
+        "median": 247.0,
+        "median_1d": "247.0",
+        "median_0d": "247",
+        "p75": 314.0,
+        "p75_1d": "314.0",
+        "p90": 346.0,
+        "max": 427.0,
+        "max_1d": "427.0",
+        "mean": 250.9,
+        "cv_pct": 34.9,
+        "cv_1d": "34.9",
+        "cv_0d": "35",
+        "ratio": 4.27,
+        "ratio_1d": "4.3"
+      }
+    },
+    "FKM_75A": {
+      "family": "FKM",
+      "hardness_shore_a": 75,
+      "tensile_mpa": {
+        "n": 57,
+        "min": 6.21,
+        "min_1d": "6.2",
+        "p10": 10.0,
+        "p25": 11.38,
+        "p25_1d": "11.4",
+        "median": 13.79,
+        "median_1d": "13.8",
+        "median_0d": "14",
+        "p75": 15.51,
+        "p75_1d": "15.5",
+        "p90": 17.67,
+        "max": 20.4,
+        "max_1d": "20.4",
+        "mean": 13.52,
+        "cv_pct": 22.0,
+        "cv_1d": "22.0",
+        "cv_0d": "22",
+        "ratio": 3.29,
+        "ratio_1d": "3.3"
+      },
+      "elongation_pct": {
+        "n": 65,
+        "min": 100.0,
+        "min_1d": "100.0",
+        "p10": 157.6,
+        "p25": 170.0,
+        "p25_1d": "170.0",
+        "median": 198.0,
+        "median_1d": "198.0",
+        "median_0d": "198",
+        "p75": 229.0,
+        "p75_1d": "229.0",
+        "p90": 283.0,
+        "max": 413.0,
+        "max_1d": "413.0",
+        "mean": 208.57,
+        "cv_pct": 28.4,
+        "cv_1d": "28.4",
+        "cv_0d": "28",
+        "ratio": 4.13,
+        "ratio_1d": "4.1"
+      }
+    },
+    "VMQ_70A": {
+      "family": "VMQ",
+      "hardness_shore_a": 70,
+      "tensile_mpa": {
+        "n": 33,
+        "min": 4.48,
+        "min_1d": "4.5",
+        "p10": 5.24,
+        "p25": 6.3,
+        "p25_1d": "6.3",
+        "median": 7.03,
+        "median_1d": "7.0",
+        "median_0d": "7",
+        "p75": 7.87,
+        "p75_1d": "7.9",
+        "p90": 8.68,
+        "max": 9.24,
+        "max_1d": "9.2",
+        "mean": 7.0,
+        "cv_pct": 17.9,
+        "cv_1d": "17.9",
+        "cv_0d": "18",
+        "ratio": 2.06,
+        "ratio_1d": "2.1"
+      },
+      "elongation_pct": {
+        "n": 39,
+        "min": 100.0,
+        "min_1d": "100.0",
+        "p10": 167.3,
+        "p25": 194.0,
+        "p25_1d": "194.0",
+        "median": 257.0,
+        "median_1d": "257.0",
+        "median_0d": "257",
+        "p75": 331.5,
+        "p75_1d": "331.5",
+        "p90": 600.0,
+        "max": 765.0,
+        "max_1d": "765.0",
+        "mean": 301.65,
+        "cv_pct": 54.5,
+        "cv_1d": "54.5",
+        "cv_0d": "55",
+        "ratio": 7.65,
+        "ratio_1d": "7.7"
+      }
+    },
+    "FFKM_75A": {
+      "family": "FFKM",
+      "hardness_shore_a": 75,
+      "tensile_mpa": {
+        "n": 12,
+        "min": 10.3,
+        "min_1d": "10.3",
+        "p10": 11.73,
+        "p25": 14.02,
+        "p25_1d": "14.0",
+        "median": 16.69,
+        "median_1d": "16.7",
+        "median_0d": "17",
+        "p75": 18.15,
+        "p75_1d": "18.2",
+        "p90": 19.86,
+        "max": 21.0,
+        "max_1d": "21.0",
+        "mean": 16.16,
+        "cv_pct": 20.8,
+        "cv_1d": "20.8",
+        "cv_0d": "21",
+        "ratio": 2.04,
+        "ratio_1d": "2.0"
+      },
+      "elongation_pct": {
+        "n": 13,
+        "min": 130.0,
+        "min_1d": "130.0",
+        "p10": 141.0,
+        "p25": 150.0,
+        "p25_1d": "150.0",
+        "median": 152.0,
+        "median_1d": "152.0",
+        "median_0d": "152",
+        "p75": 170.0,
+        "p75_1d": "170.0",
+        "p90": 194.0,
+        "max": 200.0,
+        "max_1d": "200.0",
+        "mean": 160.54,
+        "cv_pct": 13.6,
+        "cv_1d": "13.6",
+        "cv_0d": "14",
+        "ratio": 1.54,
+        "ratio_1d": "1.5"
+      }
+    }
+  },
+  "compression_set_cohorts": {
+    "EPDM_22h_70C": {
+      "family": "EPDM",
+      "hours": 22,
+      "temp_c": 70,
+      "n": 23,
+      "min": 6.0,
+      "min_1d": "6.0",
+      "p10": 11.0,
+      "p25": 12.0,
+      "p25_1d": "12.0",
+      "median": 13.0,
+      "median_1d": "13.0",
+      "median_0d": "13",
+      "p75": 17.5,
+      "p75_1d": "17.5",
+      "p90": 21.0,
+      "max": 23.0,
+      "max_1d": "23.0",
+      "mean": 14.67,
+      "cv_pct": 30.7,
+      "cv_1d": "30.7",
+      "cv_0d": "31",
+      "ratio": 3.83,
+      "ratio_1d": "3.8"
+    },
+    "EPDM_22h_125C": {
+      "family": "EPDM",
+      "hours": 22,
+      "temp_c": 125,
+      "n": 16,
+      "min": 6.3,
+      "min_1d": "6.3",
+      "p10": 11.0,
+      "p25": 12.5,
+      "p25_1d": "12.5",
+      "median": 19.5,
+      "median_1d": "19.5",
+      "median_0d": "20",
+      "p75": 36.5,
+      "p75_1d": "36.5",
+      "p90": 43.0,
+      "max": 47.0,
+      "max_1d": "47.0",
+      "mean": 23.58,
+      "cv_pct": 57.8,
+      "cv_1d": "57.8",
+      "cv_0d": "58",
+      "ratio": 7.46,
+      "ratio_1d": "7.5"
+    },
+    "EPDM_22h_150C": {
+      "family": "EPDM",
+      "hours": 22,
+      "temp_c": 150,
+      "n": 11,
+      "min": 15.0,
+      "min_1d": "15.0",
+      "p10": 15.0,
+      "p25": 19.0,
+      "p25_1d": "19.0",
+      "median": 19.0,
+      "median_1d": "19.0",
+      "median_0d": "19",
+      "p75": 23.0,
+      "p75_1d": "23.0",
+      "p90": 25.0,
+      "max": 25.0,
+      "max_1d": "25.0",
+      "mean": 20.27,
+      "cv_pct": 17.8,
+      "cv_1d": "17.8",
+      "cv_0d": "18",
+      "ratio": 1.67,
+      "ratio_1d": "1.7"
+    },
+    "FFKM_70h_200C": {
+      "family": "FFKM",
+      "hours": 70,
+      "temp_c": 200,
+      "n": 14,
+      "min": 18.0,
+      "min_1d": "18.0",
+      "p10": 18.15,
+      "p25": 19.13,
+      "p25_1d": "19.1",
+      "median": 21.0,
+      "median_1d": "21.0",
+      "median_0d": "21",
+      "p75": 25.75,
+      "p75_1d": "25.8",
+      "p90": 27.4,
+      "max": 32.0,
+      "max_1d": "32.0",
+      "mean": 22.57,
+      "cv_pct": 19.2,
+      "cv_1d": "19.2",
+      "cv_0d": "19",
+      "ratio": 1.78,
+      "ratio_1d": "1.8"
+    },
+    "FKM_22h_175C": {
+      "family": "FKM",
+      "hours": 22,
+      "temp_c": 175,
+      "n": 43,
+      "min": 4.0,
+      "min_1d": "4.0",
+      "p10": 7.0,
+      "p25": 9.0,
+      "p25_1d": "9.0",
+      "median": 12.0,
+      "median_1d": "12.0",
+      "median_0d": "12",
+      "p75": 16.55,
+      "p75_1d": "16.6",
+      "p90": 24.6,
+      "max": 37.0,
+      "max_1d": "37.0",
+      "mean": 13.72,
+      "cv_pct": 53.3,
+      "cv_1d": "53.3",
+      "cv_0d": "53",
+      "ratio": 9.25,
+      "ratio_1d": "9.3"
+    },
+    "FKM_22h_200C": {
+      "family": "FKM",
+      "hours": 22,
+      "temp_c": 200,
+      "n": 57,
+      "min": 7.0,
+      "min_1d": "7.0",
+      "p10": 10.0,
+      "p25": 11.4,
+      "p25_1d": "11.4",
+      "median": 15.0,
+      "median_1d": "15.0",
+      "median_0d": "15",
+      "p75": 20.0,
+      "p75_1d": "20.0",
+      "p90": 28.0,
+      "max": 48.0,
+      "max_1d": "48.0",
+      "mean": 17.18,
+      "cv_pct": 47.9,
+      "cv_1d": "47.9",
+      "cv_0d": "48",
+      "ratio": 6.86,
+      "ratio_1d": "6.9"
+    },
+    "FKM_70h_200C": {
+      "family": "FKM",
+      "hours": 70,
+      "temp_c": 200,
+      "n": 9,
+      "min": 8.0,
+      "min_1d": "8.0",
+      "p10": 13.6,
+      "p25": 15.0,
+      "p25_1d": "15.0",
+      "median": 21.5,
+      "median_1d": "21.5",
+      "median_0d": "22",
+      "p75": 25.0,
+      "p75_1d": "25.0",
+      "p90": 29.2,
+      "max": 30.0,
+      "max_1d": "30.0",
+      "mean": 20.33,
+      "cv_pct": 36.0,
+      "cv_1d": "36.0",
+      "cv_0d": "36",
+      "ratio": 3.75,
+      "ratio_1d": "3.8"
+    },
+    "NBR_22h_100C": {
+      "family": "NBR",
+      "hours": 22,
+      "temp_c": 100,
+      "n": 60,
+      "min": 6.0,
+      "min_1d": "6.0",
+      "p10": 7.0,
+      "p25": 10.0,
+      "p25_1d": "10.0",
+      "median": 13.0,
+      "median_1d": "13.0",
+      "median_0d": "13",
+      "p75": 17.0,
+      "p75_1d": "17.0",
+      "p90": 21.6,
+      "max": 36.0,
+      "max_1d": "36.0",
+      "mean": 14.0,
+      "cv_pct": 44.6,
+      "cv_1d": "44.6",
+      "cv_0d": "45",
+      "ratio": 6.0,
+      "ratio_1d": "6.0"
+    },
+    "VMQ_22h_100C": {
+      "family": "VMQ",
+      "hours": 22,
+      "temp_c": 100,
+      "n": 6,
+      "min": 13.0,
+      "min_1d": "13.0",
+      "p10": 15.5,
+      "p25": 18.5,
+      "p25_1d": "18.5",
+      "median": 21.5,
+      "median_1d": "21.5",
+      "median_0d": "22",
+      "p75": 27.5,
+      "p75_1d": "27.5",
+      "p90": 37.0,
+      "max": 45.0,
+      "max_1d": "45.0",
+      "mean": 24.67,
+      "cv_pct": 45.8,
+      "cv_1d": "45.8",
+      "cv_0d": "46",
+      "ratio": 3.46,
+      "ratio_1d": "3.5"
+    },
+    "VMQ_22h_175C": {
+      "family": "VMQ",
+      "hours": 22,
+      "temp_c": 175,
+      "n": 53,
+      "min": 8.0,
+      "min_1d": "8.0",
+      "p10": 10.0,
+      "p25": 12.0,
+      "p25_1d": "12.0",
+      "median": 15.0,
+      "median_1d": "15.0",
+      "median_0d": "15",
+      "p75": 18.0,
+      "p75_1d": "18.0",
+      "p90": 20.0,
+      "max": 24.0,
+      "max_1d": "24.0",
+      "mean": 15.2,
+      "cv_pct": 26.7,
+      "cv_1d": "26.7",
+      "cv_0d": "27",
+      "ratio": 3.0,
+      "ratio_1d": "3.0"
+    },
+    "VMQ_70h_100C": {
+      "family": "VMQ",
+      "hours": 70,
+      "temp_c": 100,
+      "n": 9,
+      "min": 25.0,
+      "min_1d": "25.0",
+      "p10": 27.4,
+      "p25": 30.0,
+      "p25_1d": "30.0",
+      "median": 32.0,
+      "median_1d": "32.0",
+      "median_0d": "32",
+      "p75": 32.0,
+      "p75_1d": "32.0",
+      "p90": 35.4,
+      "max": 45.0,
+      "max_1d": "45.0",
+      "mean": 32.0,
+      "cv_pct": 17.1,
+      "cv_1d": "17.1",
+      "cv_0d": "17",
+      "ratio": 1.8,
+      "ratio_1d": "1.8"
+    }
+  },
+  "chemical_family_shares": {
+    "NBR": {
+      "n": 1564,
+      "counts": {
+        "GOOD": 617,
+        "POOR": 485,
+        "NOT_RECOMMENDED": 433,
+        "CAUTION": 29
+      },
+      "pcts": {
+        "GOOD": "39.5",
+        "CAUTION": "1.9",
+        "POOR": "31.0",
+        "NOT_RECOMMENDED": "27.7"
+      }
+    },
+    "EPDM": {
+      "n": 1745,
+      "counts": {
+        "GOOD": 986,
+        "NOT_RECOMMENDED": 704,
+        "POOR": 52,
+        "CAUTION": 3
+      },
+      "pcts": {
+        "GOOD": "56.5",
+        "CAUTION": "0.2",
+        "POOR": "3.0",
+        "NOT_RECOMMENDED": "40.3"
+      }
+    },
+    "FKM": {
+      "n": 1606,
+      "counts": {
+        "NOT_RECOMMENDED": 226,
+        "POOR": 347,
+        "GOOD": 1029,
+        "CAUTION": 4
+      },
+      "pcts": {
+        "GOOD": "64.1",
+        "CAUTION": "0.2",
+        "POOR": "21.6",
+        "NOT_RECOMMENDED": "14.1"
+      }
+    },
+    "VMQ": {
+      "n": 896,
+      "counts": {
+        "GOOD": 236,
+        "NOT_RECOMMENDED": 562,
+        "POOR": 89,
+        "CAUTION": 9
+      },
+      "pcts": {
+        "GOOD": "26.3",
+        "CAUTION": "1.0",
+        "POOR": "9.9",
+        "NOT_RECOMMENDED": "62.7"
+      }
+    },
+    "FFKM": {
+      "n": 1925,
+      "counts": {
+        "GOOD": 1913,
+        "NOT_RECOMMENDED": 8,
+        "POOR": 3,
+        "CAUTION": 1
+      },
+      "pcts": {
+        "GOOD": "99.4",
+        "CAUTION": "0.1",
+        "POOR": "0.2",
+        "NOT_RECOMMENDED": "0.4"
+      }
+    }
+  },
+  "polarity_inversions_summary": {
+    "shared_5fam_fluids": 529,
+    "fkm_good_epdm_fail_n": 276,
+    "fkm_good_epdm_fail_pct": 52.2,
+    "nbr_good_epdm_fail_n": 173,
+    "nbr_good_epdm_fail_pct": 32.7,
+    "epdm_good_fkm_fail_n": 33,
+    "epdm_good_fkm_fail_pct": 6.2,
+    "epdm_good_fkm_fail_generic_classes": [
+      "Low-molecular-weight ketones (acetone, MEK, diisopropyl ketone, acetylacetone, chloroacetone, isophorone, acetophenone)",
+      "Phosphate ester fire-resistant hydraulic fluids (tributyl phosphate / aviation HFDR grades)",
+      "Glycol-ether automotive brake fluids (DOT 3 / DOT 4 classes)",
+      "Glycol ethers and keto-alcohols (diethylene glycol monobutyl ether, diacetone alcohol)",
+      "Cold anhydrous ammonia, ammonium salts, and low-molecular-weight aromatic amines",
+      "Methanol (wood alcohol) and organic acid salts (sodium acetate, sodium acid bisulfate)"
+    ],
+    "ffkm_non_good_n": 12,
+    "ffkm_non_good_pct": 0.6,
+    "ffkm_non_good_generic_classes": [
+      "Molten alkali metals (molten sodium, molten potassium) — NOT_RECOMMENDED (3-source consensus)",
+      "Ammonia and alkali metal solutions — NOT_RECOMMENDED (3-source consensus)",
+      "Perfluoropolyether (PFPE) and perfluorinated heat-transfer fluids — NOT_RECOMMENDED / POOR (like-dissolves-like swell)",
+      "Selected glycol-ether brake fluids and lactones — NOT_RECOMMENDED (2-source consensus)",
+      "Alkaline pulping black liquor and selected polyalkylene glycol blends — POOR / CAUTION"
+    ]
+  },
+  "curated_fluid_screening_kb": [
+    {
+      "id": "mineral_hydraulic_oil_iso_vg",
+      "name": "Mineral Hydraulic Oil (ISO VG 32/46/68, Petroleum HLP/AW)",
+      "aliases": [
+        "hydraulic oil",
+        "mineral oil",
+        "iso vg 46",
+        "iso vg 32",
+        "iso vg 68",
+        "petroleum oil",
+        "hlp",
+        "aw46"
+      ],
+      "category": "Hydraulic & Lubrication",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "GOOD",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Standard NBR (70A-90A) or FKM (>100 C). EPDM swells severely (>50%) in petroleum hydrocarbons."
+    },
+    {
+      "id": "phosphate_ester_hydraulic_fluid",
+      "name": "Phosphate Ester Hydraulic Fluid (HFDR / Aviation Fire-Resistant)",
+      "aliases": [
+        "phosphate ester",
+        "hfdr",
+        "tributyl phosphate",
+        "fire resistant hydraulic",
+        "aviation hydraulic"
+      ],
+      "category": "Hydraulic & Lubrication",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "GOOD",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Classic polarity inversion: peroxide-cured EPDM outperforms standard dipolymer FKM and NBR."
+    },
+    {
+      "id": "water_glycol_hfc_hydraulic",
+      "name": "Water-Glycol Hydraulic Fluid (HFC)",
+      "aliases": [
+        "water glycol",
+        "hfc",
+        "glycol water",
+        "fire resistant water glycol"
+      ],
+      "category": "Hydraulic & Lubrication",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "CAUTION",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "EPDM or NBR up to ~60-80 C; verify amine corrosion inhibitors with standard bisphenol-cured FKM."
+    },
+    {
+      "id": "synthetic_pao_gear_oil",
+      "name": "Synthetic Hydrocarbon / PAO Gear & Compressor Oil",
+      "aliases": [
+        "pao",
+        "polyalphaolefin",
+        "synthetic gear oil",
+        "compressor oil"
+      ],
+      "category": "Hydraulic & Lubrication",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "GOOD",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "FKM preferred above 100 C or with extreme-pressure (EP) amine/sulfur additive packages."
+    },
+    {
+      "id": "biodegradable_ester_hees",
+      "name": "Synthetic Polyol / Biodegradable Ester Hydraulic Oil (HEES)",
+      "aliases": [
+        "hees",
+        "polyol ester",
+        "biodegradable hydraulic",
+        "synthetic ester"
+      ],
+      "category": "Hydraulic & Lubrication",
+      "ratings": {
+        "NBR": "CAUTION",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "GOOD",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Verify specific ester chemistry and operating temperature; FKM or high-ACN HNBR preferred above 70 C."
+    },
+    {
+      "id": "acetone",
+      "name": "Acetone (Low-Molecular-Weight Ketone)",
+      "aliases": [
+        "acetone",
+        "propanone",
+        "ketone"
+      ],
+      "category": "Polar Solvents (Ketones & Esters)",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "GOOD",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Polarity inversion: ketones aggressively swell and soften standard FKM and NBR; select EPDM or FFKM."
+    },
+    {
+      "id": "methyl_ethyl_ketone_mek",
+      "name": "Methyl Ethyl Ketone (MEK / 2-Butanone)",
+      "aliases": [
+        "mek",
+        "methyl ethyl ketone",
+        "2-butanone",
+        "butanone"
+      ],
+      "category": "Polar Solvents (Ketones & Esters)",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "GOOD",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Polarity inversion: EPDM (peroxide-cured) or FFKM required; standard FKM suffers rapid volumetric swell."
+    },
+    {
+      "id": "ethyl_acetate",
+      "name": "Ethyl Acetate / Alkyl Ester Solvents",
+      "aliases": [
+        "ethyl acetate",
+        "butyl acetate",
+        "acetate ester"
+      ],
+      "category": "Polar Solvents (Ketones & Esters)",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "CAUTION",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Standard FKM and NBR fail rapidly; EPDM works in static ambient service, FFKM required for elevated T."
+    },
+    {
+      "id": "glycol_ether_brake_fluid",
+      "name": "Glycol-Ether Automotive Brake Fluid (DOT 3 / DOT 4 Class)",
+      "aliases": [
+        "brake fluid",
+        "dot 3",
+        "dot 4",
+        "dot3",
+        "dot4",
+        "glycol brake fluid"
+      ],
+      "category": "Automotive & Cooling",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "GOOD",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "POOR",
+        "FFKM": "CAUTION"
+      },
+      "polarity_inversion": true,
+      "notes": "Polarity inversion: peroxide-cured EPDM is the industry standard for glycol brake fluids; avoid petroleum oils."
+    },
+    {
+      "id": "ethylene_glycol_coolant",
+      "name": "Ethylene Glycol / Propylene Glycol Water Coolant (50/50)",
+      "aliases": [
+        "coolant",
+        "antifreeze",
+        "ethylene glycol",
+        "propylene glycol",
+        "oat coolant"
+      ],
+      "category": "Automotive & Cooling",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "CAUTION",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "EPDM excels in hot aqueous glycols (up to 135-150 C); verify OAT/amine inhibitors if selecting FKM."
+    },
+    {
+      "id": "hot_water_and_steam",
+      "name": "Hot Water & Low-Pressure Steam (>100 C)",
+      "aliases": [
+        "steam",
+        "hot water",
+        "boiling water",
+        "boiler water",
+        "pressurized water"
+      ],
+      "category": "Water, Steam & CIP",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "GOOD",
+        "FKM": "POOR",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Peroxide-cured EPDM handles steam up to ~150 C; standard bisphenol FKM hydrolyzes/blisters in hot steam."
+    },
+    {
+      "id": "potable_cold_water",
+      "name": "Potable / Ambient Process Water (<60 C)",
+      "aliases": [
+        "water",
+        "potable water",
+        "drinking water",
+        "tap water",
+        "deionized water"
+      ],
+      "category": "Water, Steam & CIP",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "GOOD",
+        "VMQ": "GOOD",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "EPDM (NSF-61/WRAS grade) resists chloramines better than standard NBR in municipal potable water."
+    },
+    {
+      "id": "cnc_metalworking_coolant",
+      "name": "Water-Miscible CNC Metalworking Coolant (Emulsion / Semi-Synthetic with Amines)",
+      "aliases": [
+        "cnc coolant",
+        "cutting fluid",
+        "metalworking fluid",
+        "soluble oil",
+        "machining coolant"
+      ],
+      "category": "Machining & Industrial Process",
+      "ratings": {
+        "NBR": "CAUTION",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "CAUTION",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Dual-hazard medium: petroleum oil phase swells EPDM while alkaline ethanolamines attack bisphenol-cured FKM. Use peroxide-cured base-resistant FKM (FEPM/GLT/peroxide-FKM) or verify immersion."
+    },
+    {
+      "id": "anhydrous_ammonia_cold",
+      "name": "Anhydrous Ammonia (Cold Gas / Liquid)",
+      "aliases": [
+        "ammonia",
+        "anhydrous ammonia",
+        "nh3",
+        "ammonium hydroxide"
+      ],
+      "category": "Alkaline & Amine Media",
+      "ratings": {
+        "NBR": "CAUTION",
+        "EPDM": "GOOD",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Polarity inversion: amines and ammonia dehydrofluorinate standard FKM; EPDM or specialty FFKM required."
+    },
+    {
+      "id": "ammonia_lithium_solution",
+      "name": "Ammonia + Alkali Metal Solution",
+      "aliases": [
+        "ammonia lithium",
+        "alkali ammonia"
+      ],
+      "category": "Extreme / FFKM Exclusion Media",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "NOT_RECOMMENDED"
+      },
+      "polarity_inversion": false,
+      "notes": "Known FFKM exclusion (3-source consensus): alkali metals in ammonia defluorinate perfluoroelastomers."
+    },
+    {
+      "id": "molten_alkali_metals",
+      "name": "Molten Sodium / Molten Potassium (Alkali Metals)",
+      "aliases": [
+        "molten sodium",
+        "molten potassium",
+        "liquid sodium",
+        "alkali metal"
+      ],
+      "category": "Extreme / FFKM Exclusion Media",
+      "ratings": {
+        "NBR": "NOT_RECOMMENDED",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "NOT_RECOMMENDED"
+      },
+      "polarity_inversion": false,
+      "notes": "Known FFKM exclusion (3-source consensus): metallic seals required; all five elastomer families fail."
+    },
+    {
+      "id": "perfluorinated_heat_transfer_fluid",
+      "name": "Perfluoropolyether (PFPE) / Perfluorinated Heat-Transfer Fluids",
+      "aliases": [
+        "pfpe",
+        "perfluoropolyether",
+        "fluorinated heat transfer",
+        "perfluorocarbon",
+        "perfluorinated fluid"
+      ],
+      "category": "Extreme / FFKM Exclusion Media",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "CAUTION",
+        "VMQ": "POOR",
+        "FFKM": "NOT_RECOMMENDED"
+      },
+      "polarity_inversion": true,
+      "notes": "Known FFKM exclusion: like-dissolves-like perfluorinated fluids cause extreme swell in FFKM/FKM; use hydrocarbon elastomers where temperature permits."
+    },
+    {
+      "id": "methanol",
+      "name": "Methanol (Methyl Alcohol / Wood Alcohol)",
+      "aliases": [
+        "methanol",
+        "methyl alcohol",
+        "wood alcohol",
+        "ch3oh"
+      ],
+      "category": "Alcohols",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "NOT_RECOMMENDED",
+        "VMQ": "GOOD",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Standard dipolymer FKM swells in methanol; select EPDM, NBR (cold), specialty high-F FKM, or FFKM."
+    },
+    {
+      "id": "ethanol_and_ipa",
+      "name": "Ethanol / Isopropyl Alcohol (IPA)",
+      "aliases": [
+        "ethanol",
+        "ipa",
+        "isopropyl alcohol",
+        "isopropanol",
+        "alcohol"
+      ],
+      "category": "Alcohols",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "GOOD",
+        "VMQ": "GOOD",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Broadly compatible at ambient temperature; verify grade for fuel-blended ethanol (E10/E85 requires FKM)."
+    },
+    {
+      "id": "diesel_ulsd",
+      "name": "Diesel Fuel / ULSD / Biodiesel (B20)",
+      "aliases": [
+        "diesel",
+        "ulsd",
+        "biodiesel",
+        "fuel oil",
+        "kerosene",
+        "jet a"
+      ],
+      "category": "Fuels & Hydrocarbons",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "GOOD",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "FKM strongly recommended for modern ULSD/biodiesel blends and elevated injection temperatures."
+    },
+    {
+      "id": "gasoline_e10_e85",
+      "name": "Gasoline / Oxygenated Fuel (E10 / E85)",
+      "aliases": [
+        "gasoline",
+        "petrol",
+        "e10",
+        "e85",
+        "motor fuel"
+      ],
+      "category": "Fuels & Hydrocarbons",
+      "ratings": {
+        "NBR": "CAUTION",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "GOOD",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "High-fluorine FKM (Type B/F) required for low permeation and alcohol-blended gasoline resistance."
+    },
+    {
+      "id": "compressed_air_oil_mist",
+      "name": "Compressed Air (Dry or Mineral Oil-Lubricated)",
+      "aliases": [
+        "compressed air",
+        "pneumatic air",
+        "air oil mist",
+        "shop air"
+      ],
+      "category": "Gases & Pneumatics",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "NOT_RECOMMENDED",
+        "FKM": "GOOD",
+        "VMQ": "CAUTION",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Even trace compressor mineral oil mist swells EPDM; use NBR (<100 C) or FKM (>100 C)."
+    },
+    {
+      "id": "nitrogen_high_pressure_rgd",
+      "name": "High-Pressure Nitrogen / CO2 / Methane (RGD / Accumulator Service)",
+      "aliases": [
+        "nitrogen",
+        "n2",
+        "co2",
+        "methane",
+        "natural gas",
+        "rgd",
+        "accumulator gas"
+      ],
+      "category": "Gases & Pneumatics",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "CAUTION",
+        "FKM": "GOOD",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "VMQ has ~10-20x higher gas permeability. For >70 bar rapid decompression specify NORSOK M-710 / ISO 23936-2 RGD-qualified 90A FKM or HNBR."
+    },
+    {
+      "id": "ozone_and_weathering",
+      "name": "Ozone / UV / Outdoor Weathering",
+      "aliases": [
+        "ozone",
+        "uv",
+        "weathering",
+        "outdoor",
+        "sunlight"
+      ],
+      "category": "Gases & Pneumatics",
+      "ratings": {
+        "NBR": "POOR",
+        "EPDM": "GOOD",
+        "FKM": "GOOD",
+        "VMQ": "GOOD",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Unprotected NBR cracks under stretched ozone exposure; EPDM, VMQ, or FKM provide outstanding ozone immunity."
+    },
+    {
+      "id": "hydrogen_sulfide_sour_gas",
+      "name": "Hydrogen Sulfide (H2S / Sour Oilfield Service)",
+      "aliases": [
+        "h2s",
+        "hydrogen sulfide",
+        "sour gas"
+      ],
+      "category": "Acids, Bases & Process Chemicals",
+      "ratings": {
+        "NBR": "POOR",
+        "EPDM": "CAUTION",
+        "FKM": "CAUTION",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Dry cold H2S favors EPDM; hot sour hydrocarbon service requires peroxide-cured base-resistant FKM, FEPM, or FFKM."
+    },
+    {
+      "id": "sulfuric_acid_dilute",
+      "name": "Sulfuric Acid (Dilute <=50%, Ambient)",
+      "aliases": [
+        "sulfuric acid",
+        "h2so4",
+        "battery acid"
+      ],
+      "category": "Acids, Bases & Process Chemicals",
+      "ratings": {
+        "NBR": "POOR",
+        "EPDM": "GOOD",
+        "FKM": "GOOD",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "FKM (acid-resistant grade) or EPDM for dilute ambient; concentrated >70% or hot acid requires FKM/FFKM verification."
+    },
+    {
+      "id": "sodium_hydroxide_caustic",
+      "name": "Sodium Hydroxide (NaOH / Caustic Soda / CIP Wash)",
+      "aliases": [
+        "sodium hydroxide",
+        "naoh",
+        "caustic soda",
+        "cip caustic",
+        "alkali"
+      ],
+      "category": "Acids, Bases & Process Chemicals",
+      "ratings": {
+        "NBR": "CAUTION",
+        "EPDM": "GOOD",
+        "FKM": "POOR",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Polarity inversion: hot caustic CIP solutions attack standard FKM; peroxide-cured EPDM is the default food/pharma CIP choice."
+    },
+    {
+      "id": "acetic_acid_glacial",
+      "name": "Acetic Acid (Glacial / Concentrated Organic Acid)",
+      "aliases": [
+        "acetic acid",
+        "glacial acetic",
+        "organic acid"
+      ],
+      "category": "Acids, Bases & Process Chemicals",
+      "ratings": {
+        "NBR": "POOR",
+        "EPDM": "GOOD",
+        "FKM": "POOR",
+        "VMQ": "CAUTION",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": true,
+      "notes": "Polarity inversion: low-MW organic acids swell standard FKM; select EPDM (ambient) or FFKM (elevated T)."
+    },
+    {
+      "id": "silicone_oil_and_grease",
+      "name": "Silicone Oils & Silicone Greases",
+      "aliases": [
+        "silicone oil",
+        "silicone grease",
+        "polydimethylsiloxane",
+        "pdms"
+      ],
+      "category": "Hydraulic & Lubrication",
+      "ratings": {
+        "NBR": "GOOD",
+        "EPDM": "GOOD",
+        "FKM": "GOOD",
+        "VMQ": "NOT_RECOMMENDED",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Never lubricate VMQ (silicone) O-rings with silicone grease (like-dissolves-like swelling)."
+    },
+    {
+      "id": "urea_def_aqueous",
+      "name": "Diesel Exhaust Fluid (DEF / 32.5% Aqueous Urea)",
+      "aliases": [
+        "def",
+        "urea",
+        "aqueous urea",
+        "diesel exhaust fluid",
+        "scr fluid"
+      ],
+      "category": "Automotive & Cooling",
+      "ratings": {
+        "NBR": "CAUTION",
+        "EPDM": "GOOD",
+        "FKM": "CAUTION",
+        "VMQ": "POOR",
+        "FFKM": "GOOD"
+      },
+      "polarity_inversion": false,
+      "notes": "Peroxide-cured EPDM is preferred for urea/DEF circuits due to ammonia liberation at elevated temperatures."
+    }
+  ]
+}
