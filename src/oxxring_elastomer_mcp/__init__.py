@@ -1,5 +1,5 @@
 """OXXRING Elastomer Chemical Compatibility, Compression-Set & MCP Server."""
-__version__ = "1.1.1"
+__version__ = "1.1.2"
 from .seal_screen import (
     check_thermal_groove_lock,
     get_compression_set_benchmark,
