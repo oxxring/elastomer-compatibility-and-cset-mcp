@@ -1,5 +1,7 @@
 # OXXRING Elastomer Chemical Compatibility, Compression-Set & MCP Server
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460956.svg)](https://doi.org/10.5281/zenodo.25460956)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](scripts/mcp_server.py)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-059669.svg)](#quick-start)
