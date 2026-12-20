@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "oxxring-elastomer-screening": {
+      "command": "python",
+      "args": [
+        "/path/to/elastomer-compatibility-and-cset-mcp/scripts/mcp_server.py"
+      ]
+    }
+  }
+}

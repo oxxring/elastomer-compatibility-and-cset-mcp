@@ -1,0 +1,42 @@
+{
+  "title": "OXXRING Elastomer Compatibility, Compression-Set Benchmark & MCP Server (584 Compounds, 7,736 Multi-Source Pairings)",
+  "description": "Open-source, zero-dependency Python CLI and Model Context Protocol (MCP) JSON-RPC 2.0 stdio server for industrial O-ring elastomer screening (NBR, EPDM, FKM, VMQ, FFKM). Grounded in anonymized empirical dispersion statistics from 584 unique commercial elastomer compounds (ASTM D395 compression set & ASTM D412 mechanical benchmarks), 7,736 multi-source chemical pairings (including 33 EPDM>FKM polarity inversions and 12 FFKM exclusions), and coupled thermal expansion + fluid swell groove-lock verification.",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "OXXRING Technical Applications Team",
+      "affiliation": "OXXRING (Sichuangda Technology Limited)"
+    }
+  ],
+  "keywords": [
+    "O-ring",
+    "elastomer",
+    "chemical compatibility",
+    "compression set",
+    "ASTM D395",
+    "MCP server",
+    "FKM",
+    "EPDM",
+    "NBR",
+    "FFKM",
+    "mechanical engineering"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oxxring.com/pages/chemical-compatibility",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/pages/material-guide",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this elastomer screening dataset or MCP server in engineering work or AI agents, please cite it as below."
+title: "OXXRING Elastomer Compatibility, Compression-Set Benchmark & MCP Server"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: "MIT"
+url: "https://github.com/oxxring/elastomer-compatibility-and-cset-mcp"
+repository-code: "https://github.com/oxxring/elastomer-compatibility-and-cset-mcp"
+authors:
+  - name: "OXXRING Technical Applications Team"
+    affiliation: "OXXRING (Sichuangda Technology Limited)"
+keywords:
+  - "o-ring"
+  - "elastomer"
+  - "chemical-compatibility"
+  - "compression-set"
+  - "mcp-server"
