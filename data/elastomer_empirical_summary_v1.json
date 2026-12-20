@@ -30,7 +30,7 @@
       "full_name": "Acrylonitrile Butadiene Rubber (Nitrile)",
       "temp_min_c": -30,
       "temp_max_c": 100,
-      "alpha_L_per_K": 0.00014
+      "alpha_L_per_K": 0.000112
     },
     "EPDM": {
       "full_name": "Ethylene Propylene Diene Monomer",

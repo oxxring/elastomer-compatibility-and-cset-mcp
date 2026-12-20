@@ -202,27 +202,61 @@ def handle_request(req: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     }
 
 
+def _write_message(payload: Dict[str, Any], framed: bool) -> None:
+    raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    if framed:
+        header = f"Content-Length: {len(raw)}\r\n\r\n".encode("ascii")
+        sys.stdout.buffer.write(header + raw)
+    else:
+        sys.stdout.buffer.write(raw + b"\n")
+    sys.stdout.buffer.flush()
+
+
 def main() -> None:
-    for raw_line in sys.stdin:
-        line = raw_line.strip()
+    buf = sys.stdin.buffer
+    while True:
+        line = buf.readline()
         if not line:
+            break
+        stripped = line.strip()
+        if not stripped:
             continue
+
+        framed = False
+        if stripped.lower().startswith(b"content-length:"):
+            framed = True
+            try:
+                content_len = int(stripped.split(b":", 1)[1].strip())
+            except ValueError as exc:
+                _write_message(
+                    {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": f"Invalid Content-Length: {exc}"}},
+                    framed=True,
+                )
+                continue
+            # Consume remaining headers until blank line
+            while True:
+                hdr = buf.readline()
+                if not hdr or hdr.strip() == b"":
+                    break
+            body = buf.read(content_len)
+            if not body:
+                break
+            raw_text = body.decode("utf-8", errors="replace")
+        else:
+            raw_text = stripped.decode("utf-8", errors="replace")
+
         try:
-            req = json.loads(line)
+            req = json.loads(raw_text)
         except json.JSONDecodeError as exc:
-            resp = {
-                "jsonrpc": "2.0",
-                "id": None,
-                "error": {"code": -32700, "message": f"Parse error: {exc}"},
-            }
-            sys.stdout.write(json.dumps(resp) + "\n")
-            sys.stdout.flush()
+            _write_message(
+                {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": f"Parse error: {exc}"}},
+                framed=framed,
+            )
             continue
 
         resp = handle_request(req)
         if resp is not None:
-            sys.stdout.write(json.dumps(resp, ensure_ascii=False) + "\n")
-            sys.stdout.flush()
+            _write_message(resp, framed=framed)
 
 
 if __name__ == "__main__":

@@ -95,6 +95,23 @@ class TestElastomerMcpAndCli(unittest.TestCase):
         self.assertTrue(tool_out["polarity_inversion"])
         self.assertIn("EPDM", tool_out["recommended_candidates"])
 
+    def test_live_stdio_mcp_content_length_framing(self):
+        proc = subprocess.Popen(
+            [sys.executable, "-B", str(SCRIPTS_DIR / "mcp_server.py")],
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+        )
+        msg = json.dumps({"jsonrpc": "2.0", "id": 9, "method": "tools/list"}).encode("utf-8")
+        framed = f"Content-Length: {len(msg)}\r\n\r\n".encode("ascii") + msg
+        stdout, stderr = proc.communicate(framed, timeout=10)
+        self.assertEqual(proc.returncode, 0, f"stderr: {stderr}")
+        self.assertTrue(stdout.startswith(b"Content-Length:"))
+        _, body = stdout.split(b"\r\n\r\n", 1)
+        parsed = json.loads(body.decode("utf-8"))
+        self.assertEqual(parsed["id"], 9)
+        self.assertEqual(len(parsed["result"]["tools"]), 4)
+
 
 if __name__ == "__main__":
     unittest.main()
