@@ -1,6 +1,7 @@
 # OXXRING Elastomer Chemical Compatibility, Compression-Set & MCP Server
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460956.svg)](https://doi.org/10.5281/zenodo.25460956)
+[![Kaggle Dataset DOI](https://img.shields.io/badge/Kaggle_DOI-10.34740%2Fkaggle%2Fdsv%2F24639097-20BEFF.svg)](https://doi.org/10.34740/kaggle/dsv/24639097)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](scripts/mcp_server.py)
@@ -8,7 +9,7 @@
 
 An open-source, **zero-dependency Python CLI + Model Context Protocol (MCP) stdio server** giving mechanical engineers and AI coding agents direct access to anonymized empirical elastomer screening data across **584 unique commercial compounds** and **7,736 multi-source chemical pairings** (NBR, EPDM, FKM, VMQ, FFKM).
 
-> **Interactive Reference Guides:** [Chemical Compatibility Guide](https://oxxring.com/pages/chemical-compatibility) · [Elastomer Material Guide](https://oxxring.com/pages/material-guide) · [Empirical Failure Study](https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide) · [OXXRING Engineering Portal](https://oxxring.github.io/)
+> **Interactive Reference Guides & Open Data:** [Chemical Compatibility Guide](https://oxxring.com/pages/chemical-compatibility) · [Elastomer Material Guide](https://oxxring.com/pages/material-guide) · [Empirical Failure Study](https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide) · [Kaggle Tabular Dataset (DOI)](https://www.kaggle.com/datasets/oxxringengineering/o-ring-elastomer-compression-set-and-chemical-584) · [OXXRING Engineering Portal](https://oxxring.github.io/)
 
 ## Why This Exists
 
