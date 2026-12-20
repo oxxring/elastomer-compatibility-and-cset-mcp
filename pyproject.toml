@@ -34,6 +34,7 @@ Documentation = "https://oxxring.github.io/"
 Repository = "https://github.com/oxxring/elastomer-compatibility-and-cset-mcp"
 "CERN Zenodo DOI" = "https://doi.org/10.5281/zenodo.25460956"
 "Kaggle Dataset DOI" = "https://doi.org/10.34740/kaggle/dsv/24639097"
+"Hugging Face Dataset" = "https://huggingface.co/datasets/oxxring/oring-elastomer-compatibility-584"
 "Glama MCP Listing" = "https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp"
 
 [project.scripts]
