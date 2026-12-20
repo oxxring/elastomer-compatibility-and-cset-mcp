@@ -67,6 +67,21 @@ python scripts/seal_screen.py inversions --category all
 python -B -m unittest discover -s tests -v
 ```
 
+## Install from PyPI (`uvx` or `pip`)
+
+```bash
+# Zero-install MCP stdio launch (Claude Desktop, Cursor, Antigravity)
+uvx oxxring-elastomer-mcp
+
+# Or install CLI + MCP server permanently
+pip install oxxring-elastomer-mcp
+oxxring-seal screen --fluid "phosphate ester" --temp-c 80
+```
+
+- **PyPI Package:** https://pypi.org/project/oxxring-elastomer-mcp/
+- **Hugging Face Dataset (584 Compounds · 7,736 Pairings):** https://huggingface.co/datasets/oxxring/oring-elastomer-compatibility-584
+- **Kaggle Dataset (DOI `10.34740/kaggle/dsv/24639097`):** https://www.kaggle.com/datasets/oxxringengineering/o-ring-elastomer-compression-set-and-chemical-584
+
 ## Try Online on Glama
 
 Browse exposed tools, inspect automated quality checks, or test this server directly in your browser before installing via our [Glama MCP Server listing](https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector).
@@ -74,3 +89,6 @@ Browse exposed tools, inspect automated quality checks, or test this server dire
 ## Disclaimer & Scope
 
 All statistics are fully anonymized cohort aggregates with zero proprietary compound identifiers or third-party trademarks. Screening outputs support preliminary engineering triage and do not replace compound-specific ASTM D471 immersion testing, ASTM D395 compression-set qualification, or ISO 3601 gland tolerance stack-up verification.
+
+<!-- Official MCP Registry package ownership verification -->
+mcp-name: io.github.oxxring-ops/elastomer-compatibility-and-cset-mcp

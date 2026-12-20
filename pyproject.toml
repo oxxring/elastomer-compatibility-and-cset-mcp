@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oxxring-elastomer-mcp"
-version = "1.1.0"
+version = "1.1.1"
 description = "Zero-dependency O-ring elastomer chemical compatibility, ASTM D395 compression-set benchmark, thermal groove-lock calculator & MCP stdio server (584 compounds, 7,736 pairings)."
 readme = "README.md"
 license = "MIT"
