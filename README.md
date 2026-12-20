@@ -2,6 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460956.svg)](https://doi.org/10.5281/zenodo.25460956)
 [![Kaggle Dataset DOI](https://img.shields.io/badge/Kaggle_DOI-10.34740%2Fkaggle%2Fdsv%2F24639097-20BEFF.svg)](https://doi.org/10.34740/kaggle/dsv/24639097)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.oxxring--ops%2Felastomer--compatibility--and--cset--mcp-111827.svg)](https://registry.modelcontextprotocol.io/v0/servers?search=oxxring)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](scripts/mcp_server.py)

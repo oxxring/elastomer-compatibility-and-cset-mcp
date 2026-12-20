@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.oxxring/elastomer-compatibility-and-cset-mcp",
+  "name": "io.github.oxxring-ops/elastomer-compatibility-and-cset-mcp",
   "title": "OXXRING Elastomer Compatibility & Compression-Set MCP",
   "description": "Zero-dependency O-ring elastomer screening (NBR/EPDM/FKM/VMQ/FFKM): 584 compounds, 7,736 pairings.",
-  "websiteUrl": "https://github.com/oxxring/elastomer-compatibility-and-cset-mcp",
+  "websiteUrl": "https://oxxring.com/pages/chemical-compatibility",
   "repository": {
     "url": "https://github.com/oxxring/elastomer-compatibility-and-cset-mcp",
     "source": "github"
